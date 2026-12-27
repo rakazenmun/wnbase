@@ -6,6 +6,7 @@
   <title>wnbase - projects</title>
   <link rel="preload" as="image" href="/background.webp" fetchpriority="high">
   <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/projects/mun.css">
   <link rel="icon" href="/favicon.png" type="image/png">
 </head>
 <body>
@@ -18,14 +19,190 @@
     </nav>
 
     <h1>projects</h1>
+    <a class="mun" href="https://mun.wnbase.com" draggable="false">
+      <b>mun</b>
+      <span><em>Iris</em> wants to read Numora.</span>
+      <span class="btn">Deny</span>
+      <span class="btn blue">Allow Once</span>
+      <i class="agent atlas"></i>
+      <i class="agent forge"></i>
+      <i class="agent iris"></i>
+    </a>
     <div class="links">
       <a href="https://status.wnbase.com">Status</a>
       <a href="https://numora.wnbase.com">Numora</a>
-      <a href="https://pdf.wnbase.com">PDFs</a>
+      <a class="perch" href="https://pdf.wnbase.com">PDFs<i class="agent scout"></i></a>
       <a href="https://cfrace.wnbase.com">Codeforces Race</a>
       <a href="https://cdn.wnbase.com">CDN</a>
       <a class="disabled" href="https://pulse.wnbase.com">Pulse Check <small>soon</small></a>
     </div>
   </main>
+
+  <dialog class="world" aria-label="mun" tabindex="-1">
+    <div class="back"></div>
+    <div class="grid">
+      <div class="tile home">
+        <a href="https://mun.wnbase.com">mun</a>
+        <p>Watch your agents think.</p>
+        <i class="agent atlas"></i>
+        <i class="agent forge"></i>
+        <i class="agent iris"></i>
+        <i class="agent scout"></i>
+      </div>
+      <div class="tile think">
+        <h2>Live thinking</h2>
+        <p>The ask is a one-page site for Ember, checked in a real browser before anyone signs off. That splits cleanly into three parts. Forge builds the page.</p>
+        <i class="agent atlas"></i>
+      </div>
+      <div class="tile chat">
+        <h2>One room</h2>
+        <p class="me">Build a page for Ember.</p>
+        <p><i class="agent atlas"></i>Plan's on the board. Three tasks, one owner each.</p>
+        <p><i class="agent forge"></i>Starting on the page.</p>
+        <p><i class="agent iris"></i>I'll check it at 1280px.</p>
+        <p class="quiet"><i class="agent scout asleep"></i>quiet, spends nothing</p>
+      </div>
+      <div class="tile ask">
+        <h2>Permissions</h2>
+        <div class="wall"></div>
+        <i class="agent iris"></i>
+        <p><em>Iris</em> wants to read Numora.</p>
+        <div class="row">
+          <button class="btn" value="no">Deny</button>
+          <button class="btn" value="yes">Allow Always</button>
+          <button class="btn blue" value="yes">Allow Once</button>
+        </div>
+      </div>
+      <div class="tile replay">
+        <h2>Replay</h2>
+        <div class="line">
+          <span><i class="agent forge"></i></span>
+          <span><i class="agent forge"></i></span>
+          <span><i class="agent forge"></i></span>
+          <span><i class="agent forge"></i></span>
+        </div>
+      </div>
+      <div class="tile phone">
+        <h2>From your phone</h2>
+        <div class="screen">
+          <strong>9:41</strong>
+          <p><i class="agent iris"></i>Iris wants to read Numora.</p>
+          <p class="me">allow</p>
+        </div>
+      </div>
+      <div class="tile web">
+        <h2>Web search</h2>
+        <div class="glass"><i class="agent scout"></i></div>
+      </div>
+      <div class="tile plan">
+        <h2>Plan first</h2>
+        <ul>
+          <li>Build the page</li>
+          <li>Check it in a browser</li>
+          <li>Find a font stack</li>
+        </ul>
+        <i class="agent atlas"></i>
+      </div>
+      <div class="tile tasks">
+        <h2>Tasks</h2>
+        <div class="board">
+          <span></span><span></span><span></span><span></span>
+          <div class="carry"><i class="agent forge"></i></div>
+        </div>
+      </div>
+      <div class="tile when">
+        <h2>Schedules</h2>
+        <strong>8:59</strong>
+        <strong>9:00</strong>
+        <i class="agent forge asleep"></i>
+      </div>
+      <div class="tile spend">
+        <h2>Budgets</h2>
+        <strong></strong>
+        <div class="fill"></div>
+      </div>
+      <div class="tile themes">
+        <h2>Theme Studio</h2>
+        <span><i class="agent"></i></span>
+        <span><i class="agent"></i></span>
+        <span><i class="agent"></i></span>
+        <span><i class="agent"></i></span>
+      </div>
+      <div class="tile box">
+        <div class="page"></div>
+        <svg class="cursor" viewBox="0 0 20 24"><path d="M2 2v17l4.5-4 3 7 3.5-1.5-3-7H16z"/></svg>
+        <h2>Boxes</h2>
+        <i class="agent iris"></i>
+        <span class="btn blue">Take Control</span>
+      </div>
+      <div class="tile debate">
+        <h2>Debate</h2>
+        <i class="agent forge"></i>
+        <i class="agent iris"></i>
+      </div>
+      <div class="tile race">
+        <h2>Race</h2>
+        <div><span><i class="agent atlas"></i></span></div>
+        <div><span><i class="agent forge"></i></span></div>
+        <div><span><i class="agent iris"></i></span></div>
+        <div><span><i class="agent scout"></i></span></div>
+      </div>
+      <div class="tile memory">
+        <h2>Memory</h2>
+        <p>This repo uses tabs, not spaces.</p>
+      </div>
+      <div class="tile local">
+        <h2>Local models</h2>
+        <p>qwen3:8b</p>
+        <i class="agent scout"></i>
+      </div>
+      <div class="tile hub">
+        <h2>GitHub triggers</h2>
+        <p>New issue</p>
+        <i class="agent atlas"></i>
+      </div>
+      <div class="tile git">
+        <h2>A branch per agent</h2>
+        <svg viewBox="0 0 300 150">
+          <path d="M-20 118H900"/>
+          <path class="one" pathLength="1" d="M40 118C80 118 70 74 110 74H200"/>
+          <path class="two" pathLength="1" d="M90 118C140 118 130 40 180 40H262"/>
+        </svg>
+        <i class="agent forge"></i>
+        <i class="agent iris"></i>
+      </div>
+      <div class="tile teams">
+        <h2>Teams</h2>
+        <i class="agent atlas"></i>
+        <i class="agent forge"></i>
+        <i class="agent iris"></i>
+      </div>
+      <div class="tile mcp">
+        <h2>MCP servers</h2>
+        <p>GitHub</p>
+        <p>a database</p>
+        <p>a browser</p>
+      </div>
+      <div class="tile plug">
+        <h2>Plugins</h2>
+        <i class="agent forge"></i>
+      </div>
+      <div class="tile undo">
+        <h2>Undo</h2>
+        <span></span><span></span><span></span>
+      </div>
+      <div class="tile dash">
+        <h2>Dashboard</h2>
+        <div class="bars"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+      <div class="tile keys">
+        <kbd>&#8984;</kbd>
+        <kbd>K</kbd>
+      </div>
+    </div>
+    <button class="close" aria-label="Close">&times;</button>
+  </dialog>
+
+  <script src="/projects/mun.js" defer></script>
 </body>
 </html>
