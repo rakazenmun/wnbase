@@ -77,15 +77,18 @@ function build() {
     clipPath: [`inset(${from.top}px ${innerWidth - from.right}px ${innerHeight - from.bottom}px ${from.left}px round 8px)`, "inset(0 round 0)"]
   }, 420);
 
+  const size = small.matches ? from.height / innerHeight : .2;
   for (const tile of tiles) {
     const at = spot(tile);
     if (tile == home || Math.abs(at.y - innerHeight / 2) > innerHeight) continue;
     const x = from.left + at.x / innerWidth * from.width - at.x;
     const y = from.top + at.y / innerHeight * from.height - at.y;
+    const half = tile.offsetHeight * scale / 2;
+    const clipPath = `inset(${(half - at.y) / scale}px 0 ${(at.y + half - innerHeight) / scale}px)`;
     move(tile, [
-      { transform: `translate(${x / scale}px, ${y / scale}px) scale(.2)`, opacity: 0 },
+      { transform: `translate(${x / scale}px, ${y / scale}px) scale(${size})`, clipPath, opacity: 0 },
       { opacity: 1, offset: .25 },
-      { transform: "none", opacity: 1 }
+      { transform: "none", clipPath, opacity: 1 }
     ], 420);
   }
 
